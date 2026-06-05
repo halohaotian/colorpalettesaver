@@ -43,11 +43,11 @@ We may update this privacy policy from time to time. Any changes will be posted 
 ### Contact Us
 
 If you have any questions about this privacy policy, please contact us at:
-jacob.wu.developer@gmail.com
+halohaotianwu@gmail.com
 
 ## Support
 
-For questions or support, please email: jacob.wu.developer@gmail.com
+For questions or support, please email: halohaotianwu@gmail.com
 
 ## Copyright
 
